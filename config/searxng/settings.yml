@@ -7,3 +7,14 @@ search:
   formats:
     - html
     - json
+
+# Off by default upstream. Brave, DuckDuckGo and Google CSE are often all blocked at once.
+engines:
+  - name: tonline
+    inactive: false
+    disabled: false
+  - name: s1search
+    inactive: false
+    disabled: false
+  - name: mojeek
+    inactive: false
